@@ -1,0 +1,222 @@
+/**
+ * Lao 301 Redirects - 管理后台样式
+ *
+ * @package Lao301Redirects
+ */
+
+.lao301redirects-wrap {
+	max-width: 1200px;
+	margin-top: 20px;
+}
+
+.lao301redirects-wrap h1 {
+	margin-bottom: 20px;
+	font-size: 23px;
+	font-weight: 400;
+}
+
+.lao301redirects-container {
+	display: flex;
+	gap: 24px;
+	margin-top: 20px;
+	flex-wrap: wrap;
+}
+
+.lao301redirects-main {
+	flex: 1;
+	min-width: 0;
+}
+
+.lao301redirects-sidebar {
+	width: 300px;
+	flex-shrink: 0;
+}
+
+.lao301redirects-no-sidebar .lao301redirects-main {
+	max-width: 100%;
+}
+
+@media screen and (max-width: 782px) {
+	.lao301redirects-sidebar {
+		width: 100%;
+	}
+}
+
+.lao301redirects-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+	border-radius: 4px;
+	padding: 20px;
+	margin-bottom: 20px;
+}
+
+.lao301redirects-card h2,
+.lao301redirects-card h3 {
+	margin-top: 0;
+	margin-bottom: 16px;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #eee;
+	font-size: 1.1em;
+}
+
+.lao301redirects-card h3 {
+	font-size: 1em;
+}
+
+.lao301redirects-form .form-table th {
+	padding: 15px 10px 15px 0;
+	width: 180px;
+}
+
+.lao301redirects-form .form-table td {
+	padding: 15px 10px;
+}
+
+.lao301-url-prefix {
+	display: inline-block;
+	margin-right: 4px;
+	color: #646970;
+	font-size: 13px;
+	vertical-align: middle;
+}
+
+.lao301redirects-form input[type="text"],
+.lao301redirects-form input[type="url"] {
+	max-width: 100%;
+}
+
+.lao301-checkbox {
+	display: inline-block;
+	margin-top: 8px;
+	font-size: 13px;
+}
+
+.lao301redirects-list-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin-bottom: 16px;
+}
+
+.lao301redirects-list-header h2 {
+	margin: 0;
+	border: none;
+	padding: 0;
+}
+
+.lao301redirects-actions {
+	display: flex;
+	gap: 8px;
+}
+
+.lao301redirects-empty {
+	color: #646970;
+	font-style: italic;
+	padding: 20px 0;
+}
+
+.lao301redirects-table {
+	margin-top: 0;
+}
+
+.lao301redirects-table .check-column {
+	width: 2.2em;
+	padding: 11px 0 0;
+	vertical-align: middle;
+}
+
+.lao301redirects-table .column-no {
+	width: 50px;
+}
+
+.lao301redirects-table .column-source {
+	min-width: 150px;
+}
+
+.lao301redirects-table .column-source .lao301-source-link {
+	word-break: break-all;
+}
+
+.lao301redirects-table .column-target {
+	min-width: 150px;
+	max-width: 250px;
+}
+
+.lao301redirects-table .column-target a {
+	word-break: break-all;
+}
+
+.lao301redirects-table .column-type {
+	width: 60px;
+}
+
+.lao301redirects-table .column-actions {
+	width: 140px;
+}
+
+.lao301redirects-table .column-actions .button {
+	margin-right: 4px;
+	margin-bottom: 4px;
+}
+
+.lao301-badge {
+	display: inline-block;
+	padding: 2px 6px;
+	margin-left: 6px;
+	font-size: 11px;
+	line-height: 1.4;
+	border-radius: 3px;
+	background: #f0f0f1;
+	color: #50575e;
+}
+
+.lao301-badge-regex {
+	background: #e7f5fe;
+	color: #0073aa;
+}
+
+.lao301-status {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 3px;
+	text-decoration: none;
+	font-size: 12px;
+}
+
+.lao301-status-enabled {
+	background: #00a32a;
+	color: #fff !important;
+}
+
+.lao301-status-enabled:hover {
+	background: #008a20;
+	color: #fff !important;
+}
+
+.lao301-status-disabled {
+	background: #dcdcde;
+	color: #50575e !important;
+}
+
+.lao301-status-disabled:hover {
+	background: #c3c4c7;
+	color: #1d2327 !important;
+}
+
+.lao301redirects-sidebar .lao301redirects-card ul {
+	margin: 0;
+	padding-left: 20px;
+}
+
+.lao301redirects-sidebar .lao301redirects-card li {
+	margin-bottom: 8px;
+	line-height: 1.5;
+}
+
+.lao301redirects-sidebar .lao301redirects-card .description {
+	margin-top: 0;
+	color: #646970;
+}
